@@ -4,6 +4,7 @@
 
 ![Status](https://img.shields.io/badge/status-in%20active%20development-orange)
 ![Contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen)
+![License: MIT](https://img.shields.io/badge/license-MIT-blue)
 
 > **🚧 Work in progress.** I am actively designing and building LedgerX. The project is currently in the **design phase**: requirements and the data model are being written before implementation begins. Expect frequent changes. Feedback, suggestions and contributions are very welcome. See [Contributing](#contributing).
 
@@ -85,6 +86,10 @@ You can help by:
 4. Push the branch and open a pull request that explains what you changed and why.
 
 All constructive feedback is appreciated, whether it is a single comment or a full design review.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
 
 ## Author
 
